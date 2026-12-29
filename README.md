@@ -7,7 +7,7 @@
 **Executable Agent Skills for Claude Code, Codex, Cursor, Antigravity & ChatGPT — AI Video Editing, Anti-Slop UI Engineering, and Open-Source Launch Auditing.**
 
 [![CI](https://github.com/Fameboyq/AetherSkills/actions/workflows/ci.yml/badge.svg)](https://github.com/Fameboyq/AetherSkills/actions/workflows/ci.yml)
-[![Skills: 3](https://img.shields.io/badge/Skills-3%20Executable%20Packs-22C55E?style=flat-square&labelColor=111114)](#included-skills)
+[![Skills: 6](https://img.shields.io/badge/Skills-6%20Executable%20Packs-22C55E?style=flat-square&labelColor=111114)](#included-skills)
 [![Zero Dependencies](https://img.shields.io/badge/Python-Stdlib%20Only-FAFAFA?style=flat-square&labelColor=111114)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-18181B?style=flat-square)](LICENSE)
 
@@ -52,6 +52,9 @@ Copy the ready-to-use system instructions from [`adapters/CHATGPT_CUSTOM_INSTRUC
 | **[`aether-cut`](skills/aether-cut/SKILL.md)** | **1-Command AI Video & Shorts Editor** — Auto-cut silence, 16:9 → 9:16 vertical Shorts/Reels/TikTok reframing, word-highlighted `.ass` captions, `-14 LUFS` sidechain-ducked music mixing, GitHub README GIFs, Discord `< 10 MB` 2-pass compression, and post-render QA with contact sheets. | [`aethercut.py`](skills/aether-cut/scripts/aethercut.py) |
 | **[`aether-design`](skills/aether-design/SKILL.md)** | **Anti-Slop Production UI Engineer** — Enforces crisp Linear / Modrinth / Vercel monochrome surface hierarchy, tight geometry, real WCAG 2.2 luminance contrast checks, `:focus-visible`, and `prefers-reduced-motion` while catching generic AI gradients & clichés. | [`design_audit.py`](skills/aether-design/scripts/design_audit.py) |
 | **[`aether-ship`](skills/aether-ship/SKILL.md)** | **Open-Source Launch & Growth Auditor** — Scores any repository `0–100` for GitHub star conversion (above-the-fold visuals, copy-paste quickstart, CI/CD, broken local images, license) and pairs with platform-native launch playbooks (HN, Reddit, DEV.to, Modrinth, Shorts). | [`repo_audit.py`](skills/aether-ship/scripts/repo_audit.py) |
+| **[`aether-mc`](skills/aether-mc/SKILL.md)** | **Minecraft 26.x Mod Engineer & Validator** — Up-to-date Java 25 / Fabric 26.3 API rules (SDL3, `GuiGraphicsExtractor`, `HudElementRegistry`) plus pre-Modrinth JAR, icon & mixin validation. | [`mc_check.py`](skills/aether-mc/scripts/mc_check.py) |
+| **[`aether-rust-exe`](skills/aether-rust-exe/SKILL.md)** | **Sub-MB Single-EXE Rust Optimizer** — Audits `Cargo.toml` release profiles (`opt-level="z"`, `lto`, `strip`, `panic="abort"`) and measures standalone binary size. | [`rust_size_audit.py`](skills/aether-rust-exe/scripts/rust_size_audit.py) |
+| **[`aether-thumbnail`](skills/aether-thumbnail/SKILL.md)** | **High-CTR Video Thumbnail Generator** — Picks the sharpest hero frame from any video and renders `1280×720` obsidian-styled covers via FFmpeg. | [`make_thumb.py`](skills/aether-thumbnail/scripts/make_thumb.py) |
 
 ---
 

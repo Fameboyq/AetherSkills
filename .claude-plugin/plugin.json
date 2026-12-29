@@ -1,7 +1,7 @@
 {
   "name": "aether-skills",
-  "version": "1.0.0",
-  "description": "Production skill pack for AI coding agents: automated FFmpeg video & Shorts editing (aether-cut), anti-slop UI design & WCAG auditing (aether-design), and open-source launch auditing (aether-ship).",
+  "version": "1.1.0",
+  "description": "6 executable skills for AI coding agents: FFmpeg video & Shorts editing (aether-cut), anti-slop UI & WCAG auditing (aether-design), GitHub launch auditing (aether-ship), Minecraft 26.x mod validation (aether-mc), Rust single-exe size auditing (aether-rust-exe), and thumbnail generation (aether-thumbnail).",
   "author": {
     "name": "Fameboyq",
     "url": "https://github.com/Fameboyq"

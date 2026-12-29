@@ -17,7 +17,7 @@ class TestAetherSkills(unittest.TestCase):
     def test_skill_frontmatter_valid(self) -> None:
         skills_dir = ROOT / "skills"
         skill_files = list(skills_dir.glob("*/SKILL.md"))
-        self.assertGreaterEqual(len(skill_files), 3)
+        self.assertGreaterEqual(len(skill_files), 6)
         for sf in skill_files:
             content = sf.read_text(encoding="utf-8")
             self.assertTrue(content.startswith("---\n"), f"{sf} missing YAML frontmatter")
