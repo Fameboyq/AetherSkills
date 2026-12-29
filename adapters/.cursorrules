@@ -1,0 +1,15 @@
+# AetherSkills Cursor / Windsurf Rules
+
+## Video Editing (AetherCut)
+- Run `python skills/aether-cut/scripts/aethercut.py probe <file>` before editing.
+- Use `desilence`, `shorts`, `captions`, `mix`, `gif`, `discord`, and `qa` subcommands instead of hand-guessing fragile FFmpeg flags.
+- Always finish video edits with `aethercut.py qa <out.mp4>` and verify `"pass": true`.
+
+## UI Design (AetherDesign)
+- Use a crisp monochrome surface hierarchy (`#09090B` / `#111114` / `#18181B`, `1px solid #27272A`) with a single restrained functional accent.
+- Keep spacing on a 4px grid, card radius 8–12px, tabular-nums for metrics, and concrete factual copy.
+- Always include `:focus-visible` and `@media (prefers-reduced-motion: reduce)`.
+- Audit UI changes with `python skills/aether-design/scripts/design_audit.py audit <path>` and verify custom hex contrast >= 4.5:1.
+
+## Open-Source Shipping (AetherShip)
+- Run `python skills/aether-ship/scripts/repo_audit.py .` before publishing any release and reach >= 85/100.

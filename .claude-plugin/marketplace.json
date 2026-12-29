@@ -1,0 +1,23 @@
+{
+  "name": "aether-skills-marketplace",
+  "owner": {
+    "name": "Fameboyq",
+    "url": "https://github.com/Fameboyq"
+  },
+  "metadata": {
+    "description": "AetherSkills — Executable AI agent skills for video editing, anti-slop UI engineering, and open-source launches.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "aether-skills",
+      "source": "./",
+      "description": "Includes aether-cut (FFmpeg video & Shorts CLI), aether-design (anti-slop UI & WCAG 2.2 auditor), and aether-ship (GitHub launch readiness auditor).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fameboyq"
+      },
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "aether-skills",
+  "version": "1.0.0",
+  "description": "Production skill pack for AI coding agents: automated FFmpeg video & Shorts editing (aether-cut), anti-slop UI design & WCAG auditing (aether-design), and open-source launch auditing (aether-ship).",
+  "author": {
+    "name": "Fameboyq",
+    "url": "https://github.com/Fameboyq"
+  },
+  "repository": "https://github.com/Fameboyq/AetherSkills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "video-editing",
+    "ffmpeg",
+    "shorts",
+    "ui-design",
+    "wcag",
+    "open-source"
+  ],
+  "skills": "./skills/"
+}
